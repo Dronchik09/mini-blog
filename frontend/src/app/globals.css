@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f6f2ea;
+  --bg-card: #fffdf9;
+  --ink-primary: #141413;
+  --ink-muted: #5c5a55;
+  --accent: #d94e28;
+  --accent-hover: #b93d1b;
+  --border-subtle: #d8d1c5;
+}
+
+@theme inline {
+  --color-paper: var(--bg-paper);
+  --color-card: var(--bg-card);
+  --color-ink: var(--ink-primary);
+  --color-muted: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-subtle: var(--border-subtle);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+  --font-mono: var(--font-jetbrains);
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: #fffdf9;
+}
