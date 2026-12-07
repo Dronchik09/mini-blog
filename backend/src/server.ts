@@ -7,12 +7,7 @@ import { errorHandler, notFoundHandler } from './middlewares/errorHandler.js';
 
 const app = express();
 
-app.use(
-  cors({
-    origin: env.frontendUrl,
-    credentials: true,
-  }),
-);
+app.use(cors());
 app.use(express.json({ limit: '10mb' }));
 
 app.get('/api/health', (_req, res) => {
